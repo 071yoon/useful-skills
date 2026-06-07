@@ -1,0 +1,18 @@
+{
+  "name": "useful-skills",
+  "version": "0.1.0",
+  "description": "Frontend, Korean writing, Korean research, and utility skills curated for reusable development workflows.",
+  "author": {
+    "name": "071yoon"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Useful Skills",
+    "shortDescription": "Frontend, engineering, and Korean utility skills.",
+    "longDescription": "A curated plugin containing React, UI review, Vercel deployment, debugging, TDD, prototyping, architecture, Korean writing, Korean research, and practical utility skills.",
+    "developerName": "071yoon",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "defaultPrompt": "Use the relevant Useful Skills guidance for this engineering, writing, research, or utility task."
+  }
+}

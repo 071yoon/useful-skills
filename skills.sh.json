@@ -1,0 +1,65 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Frontend Core",
+      "description": "React, UI, Vercel, and web engineering skills.",
+      "skills": [
+        "vercel-react-best-practices",
+        "vercel-composition-patterns",
+        "web-design-guidelines",
+        "vercel-react-view-transitions",
+        "deploy-to-vercel",
+        "vercel-optimize"
+      ]
+    },
+    {
+      "title": "Engineering Workflow",
+      "description": "Debugging, TDD, prototyping, architecture, and planning workflows.",
+      "skills": [
+        "diagnose",
+        "tdd",
+        "prototype",
+        "improve-codebase-architecture",
+        "zoom-out",
+        "to-prd"
+      ]
+    },
+    {
+      "title": "Korean Writing",
+      "description": "Korean humanizing, proofreading, counting, and style skills.",
+      "skills": [
+        "humanize-korean",
+        "korean-spell-check",
+        "korean-character-count",
+        "korean-slang-writing"
+      ]
+    },
+    {
+      "title": "Korean Research",
+      "description": "Korean news, blogs, developer news, and product research.",
+      "skills": [
+        "geeknews-search",
+        "naver-news-search",
+        "naver-blog-research",
+        "naver-shopping-search",
+        "danawa-price-search"
+      ]
+    },
+    {
+      "title": "Korean Utilities",
+      "description": "Daily Korean utility lookups with low login or secret burden.",
+      "skills": [
+        "korean-privacy-terms",
+        "korea-weather",
+        "fine-dust-location",
+        "seoul-subway-arrival",
+        "seoul-bike",
+        "delivery-tracking",
+        "lotto-results",
+        "hwp"
+      ]
+    }
+  ]
+}
